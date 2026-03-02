@@ -7,7 +7,7 @@ You can verify if you're already good to go with the following command:
 pwsh --version
 ```
 
-## Installing the PowerShell module with PSResourceGet package manager
+## Installing with PSResourceGet package manager
 
 ### 1. Install it
 From a command prompt, run:
